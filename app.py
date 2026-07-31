@@ -10,10 +10,6 @@ import pytesseract as pyt
 import numpy as np
 import streamlit as st
 
-
-
-
-
 #====================API-keys======================
 GOOGLE_API_KEY=st.sidebar.text_input("Google -API",type="password")
 GROQ_API_KEY=st.sidebar.text_input("Groq-API",type="password")
